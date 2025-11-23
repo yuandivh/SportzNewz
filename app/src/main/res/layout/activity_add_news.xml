@@ -1,0 +1,149 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:layout_gravity="center"
+    android:layout_margin="16dp"
+    tools:context=".addNews">
+
+    <TextView
+        android:id="@+id/textView2"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Add News"
+        android:fontFamily="@font/montserrat"
+        android:textStyle="bold"
+        android:textAlignment="center"
+        android:layout_marginBottom="16dp"
+        android:textSize="20dp" />
+
+    <TextView
+        android:id="@+id/textView22"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:fontFamily="@font/montserrat"
+        android:textStyle="bold"
+        android:textSize="16dp"
+        android:text="Judul" />
+
+    <EditText
+        android:id="@+id/etJudul"
+        android:layout_width="match_parent"
+        android:fontFamily="@font/montserrat"
+        android:layout_height="wrap_content"
+        android:ems="10"
+        android:inputType="text"
+        android:hint="Judul"
+        android:layout_marginBottom="16dp"
+        tools:layout_editor_absoluteY="14dp" />
+
+    <TextView
+        android:id="@+id/textView23"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:fontFamily="@font/montserrat"
+        android:textStyle="bold"
+        android:textSize="16dp"
+        android:text="Isi Berita" />
+
+    <EditText
+        android:id="@+id/etIsiBerita"
+        android:fontFamily="@font/montserrat"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:ems="10"
+        android:inputType="text"
+        android:layout_marginBottom="16dp"
+        android:hint="Isi Berita" />
+
+    <TextView
+        android:id="@+id/textView3"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Choose Category:"
+        android:fontFamily="@font/montserrat"
+        android:textStyle="bold"
+        android:layout_marginBottom="8dp"
+        android:textSize="16dp" />
+
+    <RadioGroup
+        android:layout_width="match_parent"
+        android:id="@+id/radioGroup"
+        android:layout_weight="1"
+        android:layout_height="37dp"
+        android:layout_marginBottom="32dp"
+        android:orientation="horizontal">
+
+        <RadioButton
+            android:id="@+id/rbBasketball"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textSize="12dp"
+            android:textStyle="bold"
+            android:layout_marginEnd="3dp"
+            android:background="@drawable/radio_selector"
+            android:button="@drawable/null_radio_button"
+            android:textColor="@drawable/radio_text_selector"
+            android:gravity="center"
+            android:paddingHorizontal="16dp"
+            android:fontFamily="@font/montserrat"
+            android:text="Basketball" />
+
+        <RadioButton
+            android:id="@+id/rbSoccer"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textSize="12dp"
+            android:textStyle="bold"
+            android:layout_marginEnd="3dp"
+            android:background="@drawable/radio_selector"
+            android:button="@drawable/null_radio_button"
+            android:textColor="@drawable/radio_text_selector"
+            android:gravity="center"
+            android:paddingHorizontal="16dp"
+            android:fontFamily="@font/montserrat"
+            android:text="Soccer" />
+
+        <RadioButton
+            android:id="@+id/rbTennis"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textSize="12dp"
+            android:textStyle="bold"
+            android:layout_marginEnd="3dp"
+            android:background="@drawable/radio_selector"
+            android:button="@drawable/null_radio_button"
+            android:textColor="@drawable/radio_text_selector"
+            android:gravity="center"
+            android:paddingHorizontal="16dp"
+            android:fontFamily="@font/montserrat"
+            android:text="Tennis" />
+
+        <RadioButton
+            android:id="@+id/rbBadminton"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textSize="12dp"
+            android:textStyle="bold"
+            android:layout_marginEnd="3dp"
+            android:background="@drawable/radio_selector"
+            android:button="@drawable/null_radio_button"
+            android:textColor="@drawable/radio_text_selector"
+            android:gravity="center"
+            android:paddingHorizontal="16dp"
+            android:fontFamily="@font/montserrat"
+            android:text="Badminton" />
+    </RadioGroup>
+    <Button
+        android:id="@+id/btnAddNews"
+        android:fontFamily="@font/montserrat"
+        android:layout_gravity="center"
+        android:backgroundTint="#000"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textStyle="bold"
+        android:text="Add" />
+</LinearLayout>

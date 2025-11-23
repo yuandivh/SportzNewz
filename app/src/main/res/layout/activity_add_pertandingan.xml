@@ -1,0 +1,181 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:layout_gravity="center"
+    android:layout_margin="16dp"
+    tools:context=".addPertandingan">
+
+
+    <TextView
+        android:id="@+id/textView9"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="ADD PERTANDINGAN"
+        android:textSize="20dp"
+        android:textStyle="bold"
+        android:fontFamily="@font/montserrat"
+        android:textAlignment="center"/>
+
+    <com.google.android.material.textfield.TextInputLayout
+        style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox.ExposedDropdownMenu"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:hint="Choose Team 1">
+
+        <AutoCompleteTextView
+            android:fontFamily="@font/montserrat"
+            android:id="@+id/dropdown_fieldTeam1"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:inputType="none" />
+
+    </com.google.android.material.textfield.TextInputLayout>
+
+    <com.google.android.material.textfield.TextInputLayout
+        style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox.ExposedDropdownMenu"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:hint="Choose Team 2">
+
+        <AutoCompleteTextView
+            android:fontFamily="@font/montserrat"
+            android:id="@+id/dropdown_fieldTeam2"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:inputType="none" />
+
+    </com.google.android.material.textfield.TextInputLayout>
+
+    <EditText
+        android:id="@+id/etScore1"
+        android:fontFamily="@font/montserrat"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:ems="10"
+        android:inputType="text"
+        android:hint="Score 1" />
+
+    <EditText
+        android:id="@+id/etScore2"
+        android:fontFamily="@font/montserrat"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:ems="10"
+        android:inputType="text"
+        android:hint="Score 2" />
+
+    <EditText
+        android:id="@+id/etTanggal"
+        android:fontFamily="@font/montserrat"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:ems="10"
+        android:inputType="text"
+        android:hint="Tanggal" />
+
+
+    <TextView
+        android:id="@+id/textView10"
+        android:fontFamily="@font/montserrat"
+        android:textSize="16dp"
+        android:textStyle="bold"
+        android:layout_marginBottom="8dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:text="Choose Category : " />
+
+    <RadioGroup
+        android:layout_width="wrap_content"
+        android:layout_height="37dp"
+        android:layout_weight="1"
+        android:layout_marginBottom="32dp"
+        android:id="@+id/radioGroup2"
+        android:orientation="horizontal">
+
+        <RadioButton
+            android:id="@+id/rbBasket"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textSize="12dp"
+            android:textStyle="bold"
+            android:layout_marginEnd="3dp"
+            android:background="@drawable/radio_selector"
+            android:button="@drawable/null_radio_button"
+            android:textColor="@drawable/radio_text_selector"
+            android:gravity="center"
+            android:paddingHorizontal="16dp"
+            android:fontFamily="@font/montserrat"
+            android:text="Basketball" />
+
+        <RadioButton
+            android:id="@+id/rbSepakBola"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textSize="12dp"
+            android:textStyle="bold"
+            android:layout_marginEnd="3dp"
+            android:background="@drawable/radio_selector"
+            android:button="@drawable/null_radio_button"
+            android:textColor="@drawable/radio_text_selector"
+            android:gravity="center"
+            android:paddingHorizontal="16dp"
+            android:fontFamily="@font/montserrat"
+            android:text="Soccer" />
+
+        <RadioButton
+            android:id="@+id/rbTenis"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textSize="12dp"
+            android:textStyle="bold"
+            android:layout_marginEnd="3dp"
+            android:background="@drawable/radio_selector"
+            android:button="@drawable/null_radio_button"
+            android:textColor="@drawable/radio_text_selector"
+            android:gravity="center"
+            android:paddingHorizontal="16dp"
+            android:fontFamily="@font/montserrat"
+            android:text="Tennis" />
+
+        <RadioButton
+            android:id="@+id/rbBuluTangkis"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textSize="12dp"
+            android:textStyle="bold"
+            android:layout_marginEnd="3dp"
+            android:background="@drawable/radio_selector"
+            android:button="@drawable/null_radio_button"
+            android:textColor="@drawable/radio_text_selector"
+            android:gravity="center"
+            android:paddingHorizontal="16dp"
+            android:fontFamily="@font/montserrat"
+            android:text="Badminton" />
+    </RadioGroup>
+
+    <Button
+        android:id="@+id/btnAddPertandingan"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:fontFamily="@font/montserrat"
+        android:backgroundTint="#000"
+        android:textStyle="bold"
+        android:layout_marginBottom="32dp"
+        android:text="Add Pertandingan" />
+
+    <TextView
+        android:id="@+id/tvAddNewTeam"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Add New Team"
+        android:fontFamily="@font/montserrat"
+        android:textAlignment="center" />
+
+
+</LinearLayout>

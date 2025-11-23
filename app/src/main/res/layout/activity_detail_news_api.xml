@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:layout_gravity="center"
+    android:layout_margin="16dp"
+    android:gravity="center"
+    tools:context=".detailNewsAPI">
+
+
+    <ImageView
+        android:id="@+id/ivDetailNewsAPI"
+        android:layout_width="match_parent"
+        android:layout_height="189dp"
+        app:srcCompat="@drawable/loading_progress" />
+
+    <TextView
+        android:id="@+id/tvTitleDetailNewsAPI"
+        android:fontFamily="@font/montserrat"
+        android:textStyle="bold"
+        android:textSize="18dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="16dp"
+        android:text="TextView" />
+
+    <TextView
+        android:id="@+id/tvSourceDetailNews"
+        android:fontFamily="@font/montserrat"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="TextView" />
+
+    <TextView
+        android:id="@+id/tvDeskripsiDetailNewsAPI"
+        android:fontFamily="@font/montserrat"
+        android:textSize="14dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="16dp"
+        android:text="TextView" />
+
+    <Button
+        android:backgroundTint="#000"
+        android:id="@+id/btnToSource"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Go to Source" />
+</LinearLayout>

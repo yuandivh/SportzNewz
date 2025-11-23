@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1026343335296",
+    "project_id": "sportznewz-f3ee3",
+    "storage_bucket": "sportznewz-f3ee3.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1026343335296:android:f455db0713d8d4c7323d65",
+        "android_client_info": {
+          "package_name": "paba.project.sportnews"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAK3r7-pAgJ8IZpN3FOmy5zPxGHEfcRzQw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
